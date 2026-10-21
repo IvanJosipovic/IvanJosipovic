@@ -1,0 +1,36 @@
+name: Update README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/readme.json
+      - data/readme.schema.json
+      - scripts/Update-Readme.ps1
+      - .github/workflows/update-readme.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate README
+        shell: pwsh
+        run: ./scripts/Update-Readme.ps1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/update-readme
+          delete-branch: true
+          commit-message: "docs: update README from JSON source"
+          title: "docs: update README from JSON source"
+          body: "Automated update generated from `data/readme.json`."
+          add-paths: README.md

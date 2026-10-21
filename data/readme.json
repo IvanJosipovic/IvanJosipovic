@@ -1,0 +1,43 @@
+{
+  "username": "IvanJosipovic",
+  "socialLinks": [
+    { "name": "twitter", "url": "https://twitter.com/ivanjosipovic", "color": "00acee" },
+    { "name": "linkedin", "url": "https://linkedin.com/in/ivanjosipovic", "color": "1E77B5" }
+  ],
+  "stats": true,
+  "sections": [
+    {
+      "title": "Kubernetes Projects",
+      "projects": [
+        { "repoUrl": "https://github.com/IvanJosipovic/KubeUI" },
+        { "repoUrl": "https://github.com/IvanJosipovic/Helm.NET", "projectType": "NuGet", "preRelease": true },
+        { "repoUrl": "https://github.com/IvanJosipovic/Kind.NET", "projectType": "NuGet", "preRelease": true },
+        { "repoUrl": "https://github.com/IvanJosipovic/KubernetesCRDModelGen", "projectType": "NuGet" },
+        { "repoUrl": "https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models", "projectType": "NuGet" },
+        { "repoUrl": "https://github.com/IvanJosipovic/OIDC-Guard", "projectType": "Docker" },
+        { "repoUrl": "https://github.com/IvanJosipovic/Kubernetes.AspNetCore.DataProtection", "projectType": "NuGet" },
+        { "repoUrl": "https://github.com/IvanJosipovic/function-sdk-csharp", "projectType": "NuGet", "nugetPackageId": "Function.SDK.CSharp", "preRelease": true },
+        { "repoUrl": "https://github.com/IvanJosipovic/alertmanager-receiver-azdo", "projectType": "Docker" },
+        { "repoUrl": "https://github.com/IvanJosipovic/aks-kargo-analysisrun-logs", "projectType": "Docker" }
+      ]
+    },
+    {
+      "title": "Avalonia Projects",
+      "projects": [
+        { "repoUrl": "https://github.com/IvanJosipovic/SVCSystems.Avalonia.DynamicTableView", "projectType": "NuGet", "preRelease": true },
+        { "repoUrl": "https://github.com/IvanJosipovic/SvcSystems.UI.Terminal", "projectType": "NuGet" }
+      ]
+    },
+    {
+      "title": "General Projects",
+      "projects": [
+        { "repoUrl": "https://github.com/IvanJosipovic/SvcSystems.AI.AgentClientProtocol", "projectType": "NuGet", "preRelease": true },
+        { "repoUrl": "https://github.com/IvanJosipovic/BlazorApplicationInsights", "projectType": "NuGet" },
+        { "repoUrl": "https://github.com/IvanJosipovic/YamlDotNet.System.Text.Json", "projectType": "NuGet" },
+        { "repoUrl": "https://github.com/IvanJosipovic/JsonPathLINQ", "projectType": "NuGet", "preRelease": true },
+        { "repoUrl": "https://github.com/IvanJosipovic/ACR-SyncTool", "projectType": "NuGet" },
+        { "repoUrl": "https://github.com/IvanJosipovic/Github.Release.Proxy", "projectType": "Docker", "preRelease": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ivanjosipovic.github.io/data/readme.schema.json",
+  "title": "GitHub profile README source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["username", "socialLinks", "stats", "sections"],
+  "properties": {
+    "username": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },
+    "stats": { "type": "boolean" },
+    "socialLinks": { "type": "array", "items": { "$ref": "#/$defs/socialLink" } },
+    "sections": { "type": "array", "items": { "$ref": "#/$defs/section" } }
+  },
+  "$defs": {
+    "socialLink": {
+      "type": "object", "additionalProperties": false,
+      "required": ["name", "url", "color"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "color": { "type": "string", "pattern": "^[A-Fa-f0-9]{6}$" }
+      }
+    },
+    "section": {
+      "type": "object", "additionalProperties": false,
+      "required": ["title", "projects"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "projects": { "type": "array", "items": { "$ref": "#/$defs/project" } }
+      }
+    },
+    "project": {
+      "type": "object", "additionalProperties": false,
+      "required": ["repoUrl"],
+      "properties": {
+        "repoUrl": { "type": "string", "format": "uri", "pattern": "^https://github\\.com/[^/]+/[^/]+/?$" },
+        "projectType": { "enum": ["NuGet", "Docker", null] },
+        "nugetPackageId": { "type": "string", "minLength": 1 },
+        "preRelease": { "type": "boolean" }
+      }
+    }
+  }
+}
