@@ -78,6 +78,14 @@
 
 ## Avalonia Projects
 
+[SVCSystems.Avalonia.DynamicTableView](https://github.com/IvanJosipovic/SVCSystems.Avalonia.DynamicTableView) - Dynamic Data Table View for Avalonia
+
+![GitHub Repo stars](https://img.shields.io/github/stars/IvanJosipovic/SVCSystems.Avalonia.DynamicTableView)
+![GitHub forks](https://img.shields.io/github/forks/IvanJosipovic/SVCSystems.Avalonia.DynamicTableView)
+![GitHub top language](https://img.shields.io/github/languages/top/IvanJosipovic/SVCSystems.Avalonia.DynamicTableView)
+[![Nuget (with prereleases)](https://img.shields.io/nuget/dt/SVCSystems.Avalonia.DynamicTableView.svg)](https://www.nuget.org/packages/SVCSystems.Avalonia.DynamicTableView)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/ivanjosipovic/SVCSystems.Avalonia.DynamicTableView)
+
 [SvcSystems.UI.Terminal](https://github.com/IvanJosipovic/SvcSystems.UI.Terminal) - Terminal Control for Avalonia
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/IvanJosipovic/SvcSystems.UI.Terminal)
@@ -87,6 +95,14 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/ivanjosipovic/SvcSystems.UI.Terminal)
 
 ## General Projects
+
+[SvcSystems.AI.AgentClientProtocol](https://github.com/IvanJosipovic/SvcSystems.AI.AgentClientProtocol) - Agent Client Protocol for .NET
+
+![GitHub Repo stars](https://img.shields.io/github/stars/IvanJosipovic/SvcSystems.AI.AgentClientProtocol)
+![GitHub forks](https://img.shields.io/github/forks/IvanJosipovic/SvcSystems.AI.AgentClientProtocol)
+![GitHub top language](https://img.shields.io/github/languages/top/IvanJosipovic/SvcSystems.AI.AgentClientProtocol)
+[![Nuget (with prereleases)](https://img.shields.io/nuget/dt/SvcSystems.AI.AgentClientProtocol.svg)](https://www.nuget.org/packages/SvcSystems.AI.AgentClientProtocol)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/ivanjosipovic/SvcSystems.AI.AgentClientProtocol)
 
 [BlazorApplicationInsights](https://github.com/IvanJosipovic/BlazorApplicationInsights) - Application Insights for Blazor web applications
 
