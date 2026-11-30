@@ -14,7 +14,6 @@
         { "repoUrl": "https://github.com/IvanJosipovic/Kind.NET", "projectType": "NuGet", "preRelease": true },
         { "repoUrl": "https://github.com/IvanJosipovic/KubernetesCRDModelGen", "projectType": "NuGet" },
         { "repoUrl": "https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models", "projectType": "NuGet" },
-        { "repoUrl": "https://github.com/IvanJosipovic/OIDC-Guard", "projectType": "Docker" },
         { "repoUrl": "https://github.com/IvanJosipovic/Kubernetes.AspNetCore.DataProtection", "projectType": "NuGet" },
         { "repoUrl": "https://github.com/IvanJosipovic/function-sdk-csharp", "projectType": "NuGet", "nugetPackageId": "Function.SDK.CSharp", "preRelease": true },
         { "repoUrl": "https://github.com/IvanJosipovic/alertmanager-receiver-azdo", "projectType": "Docker" },
