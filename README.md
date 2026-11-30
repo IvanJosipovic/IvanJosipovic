@@ -52,14 +52,6 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/IvanJosipovic/KubernetesCRDModelGen.Models)
 [![NuGet downloads (including prereleases)](https://img.shields.io/nuget/dt/KubernetesCRDModelGen.Models)](https://www.nuget.org/packages/KubernetesCRDModelGen.Models)
 
-[OIDC-Guard](https://github.com/IvanJosipovic/OIDC-Guard) - OpenID Connect (OIDC) & OAuth 2 API Server used to secure Kubernetes Ingress
-
-![GitHub stars](https://img.shields.io/github/stars/IvanJosipovic/OIDC-Guard)
-![GitHub forks](https://img.shields.io/github/forks/IvanJosipovic/OIDC-Guard)
-![GitHub top language](https://img.shields.io/github/languages/top/IvanJosipovic/OIDC-Guard)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/IvanJosipovic/OIDC-Guard)
-[![Docker](https://img.shields.io/badge/Docker-Container-2496ED?logo=docker&logoColor=white)](https://github.com/IvanJosipovic/OIDC-Guard)
-
 [Kubernetes.AspNetCore.DataProtection](https://github.com/IvanJosipovic/Kubernetes.AspNetCore.DataProtection) - Support for storing AspNetCore DataProtection keys using Kubernetes Secrets. 
 
 ![GitHub stars](https://img.shields.io/github/stars/IvanJosipovic/Kubernetes.AspNetCore.DataProtection)
